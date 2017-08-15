@@ -1,5 +1,5 @@
 Lists in `rush` are a core data type. Lists can contain strings, the other
-main data type, and other lists. Lists in `rush` are a core data type.
+main data type, and other lists.
 
 # Creating Lists
 
