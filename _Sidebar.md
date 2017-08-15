@@ -1,3 +1,8 @@
+[[Installation|Home]]
+
+[[Tutorial]]
+
+Reference
 * [[Lists]]
 * [[Variables]]
 * [[Patterns]]
