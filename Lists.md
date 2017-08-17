@@ -69,6 +69,9 @@ example:
     a[2] = x
     echo $a[2]  # outputs x
 
+You can also use the `?=`, `+=`, and `^=` special assignment operators with
+this indexing.
+
 ## Slicing Lists
 
 Like Rust, you can also extract multiple values from a list by using slices:
@@ -77,7 +80,17 @@ Like Rust, you can also extract multiple values from a list by using slices:
     echo $a[2...3]  # outputs 3 4
 
 Unlike Rust, ranges are always inclusive on both ends.
-List slices are read-only; setting to a list slice is not supported.
+
+You can also assign to list slices:
+
+    let a = 0 1 2 3 4 5
+    a[2...4] = x
+    repr $a # outputs 0 1 x 5
+
+List slices must be integer ranges. Other ranges are not supported.
+
+The `?=`, `+=`, and `^=` special assignment operators are not supported
+when assign to list slices.
 
 ## Dictionary-like Lists
 
@@ -96,6 +109,9 @@ matches that key, and returns the second value.
 When setting, the list is searched and if there's a matching pair,
 it sets the second value; otherwise, it adds a new pair to the end
 of the list.
+
+You can also use the `?=`, `+=`, and `^=` special assignment operators with
+this indexing.
 
 Note that this list is still a list; searching is O(n) time, not
 O(log n) or O(1). This feature is for convenience, not a performance

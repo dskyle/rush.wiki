@@ -43,3 +43,20 @@ as follows:
     let x = 2
     x = 4
     echo $x  # outputs 4
+
+If the variable doesn't exist yet, the assignment operator creates it first,
+as though it had `let` with the value `()`.
+
+## Special Assignment Operators
+
+There are 3 additional special asignment operators:
+
+* The `?=` operator assigns only if the value is currently `()`, or if the
+variable doesn't exist yet.
+* The `+=` operator appends the value to the end of the list contained in
+the variable. If the variable is set, but isn't a list, then the variable
+is assigned a two-element list, with the existing value first, followed by
+the new value. If the variable is not set, or is `()`, then the variable
+is set to a one-element list containing the new value.
+* The `^=` operator acts like the `+=` operator, except the new value gets
+inserted at the start of the list.

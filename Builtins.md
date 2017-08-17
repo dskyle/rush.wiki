@@ -48,6 +48,11 @@ top level of the list with two elements, and returns to firsts of those pairs
 as a new list. This gives a list of values which could be used as keys for
 dictionary-like indexing of the original list.
 
+# source
+
+Takes one argument, a file name, which it reads, parses, and executes within
+the context it is called in.
+
 # val
 
 If one argument, returns that argument as-is.
